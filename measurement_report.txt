@@ -1,0 +1,68 @@
+
+    
+    ╔════════════════════════════════════════════════════════════════════╗
+    ║                  3-FAZLI SİSTEM ÖLÇÜM RAPORU                      ║
+    ║                THREE-PHASE SYSTEM MEASUREMENT REPORT              ║
+    ╚════════════════════════════════════════════════════════════════════╝
+    
+    ┌─ SISTEM PARAMETRELERİ / SYSTEM PARAMETERS ─────────────────────────┐
+    │                                                                     │
+    │  Örnekleme Hızı:        10000 Hz                                   │
+    │  Şebeke Frekansı:       50 Hz                                      │
+    │  Voltaj Nominal:        230 V (L-N)                               │
+    │                         400 V (L-L)                               │
+    │  Akım Nominal:          10 A RMS                                   │
+    │                                                                     │
+    └─────────────────────────────────────────────────────────────────────┘
+    
+    ┌─ RMS DEĞERLERİ / RMS VALUES ────────────────────────────────────────┐
+    │                                                                     │
+    │  Voltaj (Faz A):        229.75 V                              │
+    │  Voltaj (Faz B):        229.84 V                              │
+    │  Voltaj (Faz C):        229.84 V                              │
+    │  Ortalama Voltaj:       229.81 V                            │
+    │                                                                     │
+    │  Akım (Faz A):          9.97 A                               │
+    │  Akım (Faz B):          9.97 A                               │
+    │  Akım (Faz C):          9.97 A                               │
+    │  Ortalama Akımı:        9.97 A                             │
+    │                                                                     │
+    └─────────────────────────────────────────────────────────────────────┘
+    
+    ┌─ GÜÇ PARAMETRELERİ / POWER PARAMETERS ───────────────────────────────┐
+    │                                                                     │
+    │  Aktif Güç (P):                                                    │
+    │    Faz A:               1983.29 W                            │
+    │    Faz B:               1984.28 W                            │
+    │    Faz C:               1985.27 W                            │
+    │    Toplam:              5952.84 W                         │
+    │                                                                     │
+    │  Reaktif Güç (Q):                                                  │
+    │    Faz A:               1145.62 VAR                          │
+    │    Faz B:               1145.62 VAR                          │
+    │    Faz C:               1145.62 VAR                          │
+    │    Toplam:              3436.87 VAR                       │
+    │                                                                     │
+    │  Görünür Güç (S):                                                  │
+    │    Faz A:               2290.39 VA                           │
+    │    Faz B:               2291.25 VA                           │
+    │    Faz C:               2292.11 VA                           │
+    │    Toplam:              6873.75 VA                        │
+    │                                                                     │
+    │  Güç Faktörü (PF):                                                 │
+    │    Faz A:               0.866                            │
+    │    Faz B:               0.866                            │
+    │    Faz C:               0.866                            │
+    │    Toplam:              0.866                           │
+    │                                                                     │
+    └─────────────────────────────────────────────────────────────────────┘
+    
+    ┌─ ENERJİ KALİTESİ / POWER QUALITY ───────────────────────────────────┐
+    │                                                                     │
+    │  Dengeleme Durumu:      DENGELI                                  │
+    │  Voltaj Simetri:        0.04% varyasyon                  │
+    │  Faz Simetri:           0.00% varyasyon                  │
+    │                                                                     │
+    └─────────────────────────────────────────────────────────────────────┘
+    
+    
